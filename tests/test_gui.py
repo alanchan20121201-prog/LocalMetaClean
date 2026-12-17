@@ -1,4 +1,4 @@
-"""Tests for the Tkinter GUI shell (skipped when no display is available)."""
+"""Tests for the Tkinter GUI shell (each test is skipped when no Tk display is available)."""
 
 from __future__ import annotations
 
@@ -17,26 +17,16 @@ from gui.app import App  # noqa: E402
 from tests.conftest import LOCALES_DIR  # noqa: E402
 
 
-def _display_available() -> bool:
-    try:
-        probe = tk.Tk()
-    except Exception:
-        return False
-    probe.destroy()
-    return True
-
-
-if not _display_available():
-    pytest.skip("Tk display is not available", allow_module_level=True)
-
-
 def _locale(language: str) -> dict[str, Any]:
     return json.loads((LOCALES_DIR / f"{language}.json").read_text(encoding="utf-8"))
 
 
 @pytest.fixture
 def root():
-    window = tk.Tk()
+    try:
+        window = tk.Tk()
+    except Exception as error:  # no Tk, no Tcl data files or no display
+        pytest.skip(f"Tk display is not available: {error}")
     window.withdraw()
     yield window
     window.destroy()
