@@ -2,8 +2,8 @@
 
 **Inspect and remove file metadata before you share — entirely on your computer.**
 
-[![CI](https://github.com/alanchan20121201-prog/LocalMetaClean/actions/workflows/ci.yml/badge.svg)](https://github.com/alanchan20121201-prog/LocalMetaClean/actions/workflows/ci.yml)
-[![Release](https://github.com/alanchan20121201-prog/LocalMetaClean/actions/workflows/release.yml/badge.svg)](https://github.com/alanchan20121201-prog/LocalMetaClean/actions/workflows/release.yml)
+[![CI](https://github.com/alanchan-io/LocalMetaClean/actions/workflows/ci.yml/badge.svg)](https://github.com/alanchan-io/LocalMetaClean/actions/workflows/ci.yml)
+[![Release](https://github.com/alanchan-io/LocalMetaClean/actions/workflows/release.yml/badge.svg)](https://github.com/alanchan-io/LocalMetaClean/actions/workflows/release.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 LocalMetaClean is a free, open-source (MIT) tool for Windows and any system with

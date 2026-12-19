@@ -2,8 +2,8 @@
 
 **分享之前，先檢查並移除檔案裡的元資料——全部都在你的電腦上完成。**
 
-[![CI](https://github.com/alanchan20121201-prog/LocalMetaClean/actions/workflows/ci.yml/badge.svg)](https://github.com/alanchan20121201-prog/LocalMetaClean/actions/workflows/ci.yml)
-[![Release](https://github.com/alanchan20121201-prog/LocalMetaClean/actions/workflows/release.yml/badge.svg)](https://github.com/alanchan20121201-prog/LocalMetaClean/actions/workflows/release.yml)
+[![CI](https://github.com/alanchan-io/LocalMetaClean/actions/workflows/ci.yml/badge.svg)](https://github.com/alanchan-io/LocalMetaClean/actions/workflows/ci.yml)
+[![Release](https://github.com/alanchan-io/LocalMetaClean/actions/workflows/release.yml/badge.svg)](https://github.com/alanchan-io/LocalMetaClean/actions/workflows/release.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 LocalMetaClean 是一套免費、開源（MIT）的工具，可在 Windows 以及任何安裝了 Python 的
